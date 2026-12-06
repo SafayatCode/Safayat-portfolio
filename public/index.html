@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/images/icon.jpg">
+<link rel="apple-touch-icon" href="/images/icon.jpg">
+<title>Safayatul Islam Siam | Mechanical Engineering Student</title>
+<meta name="description" content="Portfolio of Safayatul Islam Siam, final year Mechanical Engineering student at MIST.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1319;--panel:#151e27;--line:#2a3a48;--text:#e4ebf1;--mute:#93a4b3;--blue:#5cc0ea;--brass:#d6a84c;
+--head:'Barlow Condensed','Arial Narrow',Arial,sans-serif;--body:'Source Sans 3','Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--body);
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+background-size:48px 48px;background-attachment:fixed;background-blend-mode:soft-light}
+body::after{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+nav{position:sticky;top:0;z-index:20;background:rgba(13,19,25,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+padding:10px 20px;display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 22px var(--head);letter-spacing:.04em;color:var(--text)}
+nav .brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--brass)}
+.about{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:start}
+.portrait{width:100%;height:auto;aspect-ratio:7/9;object-fit:cover;object-position:center top;border:1px solid var(--line);border-top:3px solid var(--brass);border-radius:3px}nav a{color:var(--mute);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--text)}
+main{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:72px 0 8px}
+h2{font:600 38px/1.1 var(--head);margin:0 0 6px;letter-spacing:.01em}
+h2+.sub{color:var(--mute);margin:0 0 28px}
+h3{font:600 22px/1.2 var(--head);margin:0 0 4px;letter-spacing:.02em}
+p{margin:0 0 12px;max-width:68ch}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;min-height:calc(100vh - 60px);padding:40px 0}
+.hero h1{font:700 clamp(46px,8vw,88px)/.95 var(--head);margin:0 0 14px;letter-spacing:.005em}
+.hero .role{font:600 24px var(--head);color:var(--brass);margin:0 0 18px;letter-spacing:.03em}
+.hero p{color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:11px 22px;border:1px solid var(--blue);color:var(--blue);text-decoration:none;font:600 18px var(--head);letter-spacing:.04em;border-radius:3px}
+.btn.fill{background:var(--blue);color:#07202c}
+.btn:hover{border-color:var(--brass);color:var(--brass)}
+.btn.fill:hover{background:var(--brass);color:#241a05}
+.gears{width:100%;height:auto;max-height:70vh}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.facts b{color:var(--text);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:3px;padding:20px 22px}
+.card.b{border-left-color:var(--brass)}
+.card p{color:var(--mute);margin:0 0 8px;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:#0f171e;padding:3px 12px;border-radius:99px;font-size:14.5px}
+.date{color:var(--brass);font:600 17px var(--head);letter-spacing:.04em}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:24px}
+.tl .item{position:relative;padding-bottom:22px}
+.tl .item::before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--brass)}
+ul.clean{margin:0;padding-left:20px;color:var(--mute)}
+ul.clean li{margin-bottom:6px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.contact a{display:block;background:var(--panel);border:1px solid var(--line);padding:16px 18px;border-radius:3px;text-decoration:none;color:var(--text);overflow-wrap:anywhere}
+.contact a span{display:block;color:var(--mute);font-size:14px}
+.contact a:hover{border-color:var(--blue)}
+label{display:block;margin:10px 0;color:var(--mute);font-size:15px}input,textarea{display:block;width:100%;margin-top:4px;padding:10px 12px;background:#0f171e;border:1px solid var(--line);border-radius:3px;color:var(--text);font:inherit}input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:22px 0 30px;color:var(--mute);font-size:14px}
+@media(max-width:780px){.hero{grid-template-columns:1fr;min-height:0}.gears{max-height:300px;order:-1}.about{grid-template-columns:1fr}.portrait{max-width:240px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+<a class="brand" href="#top"><img src="/images/formal-pic.jpeg" alt="" width="38" height="38"><span>Safayat Siam</span></a>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#activities">Activities</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+</nav>
+<main>
+<header class="hero" id="top">
+<div>
+<h1>Safayatul Islam Siam</h1>
+<p class="role">Mechanical Engineering Final Year Student</p>
+<p>Military Institute of Science and Technology (MIST). Focused on mechanical design, manufacturing, HVAC and automobile engineering, with a strong base in materials and fluids.</p>
+<div class="btns">
+<a class="btn fill" href="https://drive.google.com/file/d/1UO9zZ3k15N5n6Y9mXuT70CPuRUchXx0R/view?usp=drive_link" target="_blank" rel="noopener">View CV</a>
+<a class="btn" href="#contact">Contact me</a>
+</div>
+<div class="facts"><span><b>Semester</b> 4-2</span><span><b>Graduation</b> 2027</span><span><b>Dhaka, Bangladesh</b></span></div>
+</div>
+<svg class="gears" viewBox="0 0 400 300" role="img" aria-label="Two meshing gears">
+<g id="g1" transform="translate(136 150)"><path id="p1" fill="rgba(92,192,234,.08)" stroke="#5cc0ea" stroke-width="2" fill-rule="evenodd"/>
+<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite" additive="sum" id="a1"/></g>
+<g id="g2" transform="translate(264 150)"><g id="r2"><path id="p2" fill="rgba(214,168,76,.09)" stroke="#d6a84c" stroke-width="2" fill-rule="evenodd"/>
+<animateTransform attributeName="transform" type="rotate" from="15" to="-585" dur="40s" repeatCount="indefinite" id="a2"/></g></g>
+<g stroke="#2a3a48" stroke-width="1" stroke-dasharray="4 4"><line x1="136" y1="20" x2="136" y2="280"/><line x1="264" y1="40" x2="264" y2="260"/><line x1="10" y1="150" x2="390" y2="150"/></g>
+</svg>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<div class="about"><img class="portrait" src="/images/formal-pic.jpeg" alt="Safayatul Islam Siam" width="640" height="853"><div>
+<p>I am completing my Bachelor's degree in Mechanical Engineering at MIST and plan to build my career in the engineering field. My strongest interests are mechanical design, manufacturing, HVAC and automobile engineering.</p>
+<p>I have solid knowledge of materials and fluids, and I enjoy research. I am currently working on a research project, and I have already completed one as part of my GERM course. I also completed a web development course, which helps me build tools and present my work.</p>
+</div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">Tools and knowledge I use</p>
+<div class="grid">
+<div class="card"><h3>Engineering software</h3><ul class="tags"><li>SolidWorks</li><li>ANSYS</li><li>MATLAB</li></ul></div>
+<div class="card"><h3>Core knowledge</h3><ul class="tags"><li>Machine Design</li><li>CAD/CAM</li><li>Fluid Mechanics</li><li>Thermodynamics</li><li>Materials</li></ul></div>
+<div class="card b"><h3>Programming</h3><ul class="tags"><li>C</li><li>JavaScript</li><li>Web development</li></ul></div>
+<div class="card b"><h3>Soft skills</h3><ul class="tags"><li>Leadership</li><li>Teamwork</li><li>Problem solving</li><li>Research</li></ul></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Projects and research</h2>
+<p class="sub">Academic and research work</p>
+<div class="grid" id="projects">
+<div class="card"><h3>GERM course project</h3><p>A completed research work done as part of the GERM course.</p><p class="date">Completed</p></div>
+<div class="card b"><h3>Ongoing research</h3><p>A research project currently in progress.</p><p class="date">In progress</p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<p class="sub">Training and academic background</p>
+<div class="tl">
+<div class="item"><span class="date">Internship</span><h3>Bangladesh Air Force</h3><p>Completed an internship with the Bangladesh Air Force.</p></div>
+<div class="item"><span class="date">2027 (expected)</span><h3>B.Sc. in Mechanical Engineering</h3><p>Military Institute of Science and Technology (MIST), currently in semester 4-2.</p></div>
+<div class="item"><span class="date">Course</span><h3>Web Development, Programming Hero</h3><p>Completed the 13th batch of the web development course.</p></div>
+</div>
+</section>
+
+<section id="activities">
+<h2>Leadership and activities</h2>
+<p class="sub">Clubs, memberships and volunteering</p>
+<div class="grid">
+<div class="card"><h3>Cricket team</h3><p>Vice Captain of the current team.</p></div>
+<div class="card"><h3>MIST Photography Club</h3><p>Senior Executive Member.</p></div>
+<div class="card b"><h3>Memberships</h3><p>Institution of Mechanical Engineers (IME), MIST Chapter</p><p>UNYSaB, MIST Chapter</p></div>
+<div class="card b"><h3>Volunteering</h3><p>Volunteer, Organization of Disaster Management. Also active in volunteering and leadership programs of several organizations.</p></div>
+</div>
+</section>
+
+<section id="achievements">
+<h2>Achievements</h2>
+<p class="sub">Competitions and recognition</p>
+<div class="card b"><h3>Top 3, University Activation Program</h3><p>Placed among the top 3 teams out of 25 teams. I have also taken part in many other competitions.</p></div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="sub">Open to internships and entry-level engineering roles</p>
+<div class="contact">
+<a href="mailto:siam70344@gmail.com"><span>Email</span>siam70344@gmail.com</a>
+<a href="https://wa.me/8801609240557" target="_blank" rel="noopener"><span>WhatsApp / Phone</span>+880 1609 240557</a>
+<a href="https://www.linkedin.com/in/safayat-siam" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/safayat-siam</a>
+<a href="https://drive.google.com/file/d/1UO9zZ3k15N5n6Y9mXuT70CPuRUchXx0R/view?usp=drive_link" target="_blank" rel="noopener"><span>Curriculum vitae</span>Open CV</a>
+</div>
+<form id="cf" class="card" style="margin-top:18px" novalidate>
+<h3>Send a message</h3>
+<label>Name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>Message<textarea name="message" required maxlength="2000" rows="4"></textarea></label>
+<button class="btn fill" type="submit" style="cursor:pointer;margin-top:6px">Send message</button>
+<p id="cfs" role="status" style="margin:10px 0 0"></p>
+</form>
+</section>
+<footer>© 2026 Safayatul Islam Siam</footer>
+</main>
+<script>
+function gear(n,r,h){var s=2*Math.PI/n,d="",i,k,pts;
+for(i=0;i<n;i++){var a=i*s;pts=[[a-.26*s,r-h],[a-.15*s,r+h],[a+.15*s,r+h],[a+.26*s,r-h]];
+for(k=0;k<4;k++)d+=(i+k?"L":"M")+(pts[k][1]*Math.cos(pts[k][0])).toFixed(1)+" "+(pts[k][1]*Math.sin(pts[k][0])).toFixed(1)+" ";}
+return d+"Z M"+(r*.28)+" 0a"+(r*.28)+" "+(r*.28)+" 0 1 0 "+(-r*.56)+" 0a"+(r*.28)+" "+(r*.28)+" 0 1 0 "+(r*.56)+" 0Z";}
+document.getElementById("p1").setAttribute("d",gear(20,80,8));
+document.getElementById("p2").setAttribute("d",gear(12,48,8));
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){["a1","a2"].forEach(function(i){var e=document.getElementById(i);e.parentNode.removeChild(e)});document.getElementById("r2").setAttribute("transform","rotate(15)")}
+fetch("/api/projects").then(function(r){return r.ok?r.json():[]}).then(function(list){
+if(!list.length)return;var box=document.getElementById("projects");box.innerHTML="";
+list.forEach(function(p,i){var c=document.createElement("div");c.className="card"+(i%2?" b":"");
+var h=document.createElement("h3");h.textContent=p.title;var d=document.createElement("p");d.textContent=p.description;
+var s=document.createElement("p");s.className="date";s.textContent=p.status;c.append(h,d,s);
+if(p.tools&&p.tools.length){var u=document.createElement("ul");u.className="tags";p.tools.forEach(function(t){var l=document.createElement("li");l.textContent=t;u.append(l)});c.append(u)}
+if(p.link){var a=document.createElement("a");a.href=p.link;a.target="_blank";a.rel="noopener";a.textContent="View project";c.append(a)}
+box.append(c)})}).catch(function(){});
+document.getElementById("cf").addEventListener("submit",function(e){e.preventDefault();
+var f=e.target,st=document.getElementById("cfs"),data={name:f.name.value,email:f.email.value,message:f.message.value};
+st.textContent="Sending...";
+fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
+.then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
+.then(function(){st.textContent="Message sent. Thank you!";f.reset()})
+.catch(function(err){st.textContent=err.message})});
+</script>
+</body>
+</html>
